@@ -1,0 +1,115 @@
+# ---------------------------------------
+# Java-specific
+# ---------------------------------------
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.log
+
+# Compiled class files
+bin/
+build/
+out/
+target/
+
+# Generated files
+*.iml
+*.iws
+*.ipr
+
+# ---------------------------------------
+# Gradle
+# ---------------------------------------
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+build/
+
+# Gradle Cache
+.gradle/
+.*/.gradle/
+
+# ---------------------------------------
+# Maven
+# ---------------------------------------
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# ---------------------------------------
+# IntelliJ IDEA
+# ---------------------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# IntelliJ Plugin files
+.idea_modules/
+
+# JetBrains caches
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/dictionaries
+.idea/**/shelf/
+.idea/**/libraries/
+
+# ---------------------------------------
+# VS Code
+# ---------------------------------------
+.vscode/
+
+# ---------------------------------------
+# Eclipse
+# ---------------------------------------
+.project
+.classpath
+.cproject
+.settings/
+.metadata/
+bin/
+
+# Eclipse Buildship
+.gradle/
+
+# ---------------------------------------
+# OS Specific
+# ---------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ---------------------------------------
+# Logs & temp files
+# ---------------------------------------
+*.log
+logs/
+*.tmp
+*.swp
+*.swo
+
+# ---------------------------------------
+# Java Annotation Processing (APT)
+# ---------------------------------------
+generated/
+
+# ---------------------------------------
+# Cache directories
+# ---------------------------------------
+.cache/

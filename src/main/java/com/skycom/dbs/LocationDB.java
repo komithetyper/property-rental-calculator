@@ -1,0 +1,8 @@
+package com.skycom.dbs;
+
+import com.skycom.utils.DBConnection;
+import java.sql.Connection;
+
+public class LocationDB {
+    Connection connection = DBConnection.getConnection();
+}
