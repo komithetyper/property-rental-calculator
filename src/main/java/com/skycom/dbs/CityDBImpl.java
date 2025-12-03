@@ -21,7 +21,7 @@ public class CityDBImpl implements CityDBInterface {
             PreparedStatement ps = connection.prepareStatement(sqlScript);
             ps.setString(1, cityModel.getCity_id());
             ps.setString(2, cityModel.getCity_name());
-            ps.executeQuery();
+            ps.executeUpdate();
 
             ps.close();
 
@@ -60,7 +60,7 @@ public class CityDBImpl implements CityDBInterface {
 
     @Override
     public boolean deleteCity(String cityId){
-        String sqlScript = "DELETE FROM city WHERE city_id == ?";
+        String sqlScript = "DELETE FROM city WHERE city_id = ?";
 
         try{
             PreparedStatement ps = connection.prepareStatement(sqlScript);
@@ -94,4 +94,19 @@ public class CityDBImpl implements CityDBInterface {
             return false;
         }
     }
+
+public static void main(String[] args) {
+
+        CityModel cityModel = new CityModel();
+        cityModel.setCity_id("1");
+        cityModel.setCity_name("Pune");
+
+    CityDBImpl c = new CityDBImpl();
+    c.addCity(cityModel);
+    c.allCities();
+
+    System.out.println(c.allCities());
+
+
+}
 }
