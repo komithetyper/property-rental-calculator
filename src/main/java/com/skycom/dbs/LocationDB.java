@@ -14,6 +14,4 @@ public interface LocationDB {
     public abstract boolean updateLocation(CityModel city);
 
 
-
-
 }
